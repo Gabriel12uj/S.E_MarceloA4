@@ -5,8 +5,7 @@ class SistemaEspecialistaOficina:
     - Problema de negócio: fazer a triagem inicial dos sintomas que o cliente
       relata sobre o carro e sugerir orientações antes de passar pelo mecânico.
     """
-
-    # Gabriel inicia aqui
+# Aqui inicia o programa
     def __init__(self):
         # Nome da oficina e o tipo de serviço que ela presta
         self.empresa = "Auto Oficina — Prestação de Serviços (Oficina Mecânica)"
@@ -76,7 +75,6 @@ class SistemaEspecialistaOficina:
             },
             {
 
-                #Matheus inicia aqui
                 "id": "R06",
                 # Motor esquenta demais E há indício de vazamento de fluido
                 "condicao": lambda f: f["motor_liga"] and f["superaquecimento"] and f["vazamento_fluido"],
@@ -170,7 +168,6 @@ class SistemaEspecialistaOficina:
                 "diagnostico": "Funcionamento irregular do ar-condicionado (falta de refrigeração ou odor de mofo/filtro).",
                 "recomendacao": "Verificar filtro de cabine, gás refrigerante/vazamentos e compressor.",
             },
-            #Joao inicia aqui
             {
                 "id": "R17",
                 # Cheiro de queimado sem sinal de vazamento de fluido
